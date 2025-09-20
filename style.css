@@ -1,0 +1,110 @@
+body{
+    background-color: rgb(6, 16, 16) ;
+}
+
+.title{
+    text-align: center;
+    color: rgb(152, 18, 197);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(6, 16, 16);
+    border-radius: 20px;
+    padding: 5px 1px;
+    width: fit-content, center;
+    border-style:dashed ;
+}
+
+.first{
+    text-align: center;
+    padding: auto;
+    color: rgb(152, 18, 197);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+.love{
+    font-size: 20px;
+    color: rgb(255, 0, 140);
+}
+
+a:link{
+    color: rgb(255, 0, 140);
+    background-color: transparent;
+}
+
+a:hover{
+    color: blueviolet;
+}
+
+.logo-cont{
+    overflow: hidden;
+    display: flex;
+}
+
+.logo{
+display: flex;
+flex-shrink: 0;
+gap: 3rem;
+padding: 1rem;
+animation: infinite-scroll 5s linear infinite;
+}
+
+.logo img{
+height: 3rem;
+}
+
+@keyframes infinite-scroll{
+    from{
+        transform: translateX(0)
+}
+to{
+    transform: translateX(-100%);
+}
+}
+
+hr{
+    border-color: rgb(255, 0, 140);
+}
+
+.stick{
+    display: flex;
+    gap: 1.5rem;
+}
+
+.cont{
+    color: rgb(152, 18, 197);
+
+    background-color: rgba(66, 14, 85, 0.25);
+    border-radius: 20px;
+    padding: 100px 60px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.25);
+    border-top: 50px;
+    border-bottom: 50px;
+    border-left: 50px;
+    border-right: 50px;
+}
+
+button{
+    background-color: black;
+    color: rgb(0, 0, 0);
+    padding: 12px 24px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+    font-weight: bold ;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+
+    display: block;
+    margin: 0 auto;
+}
+
+button:hover{
+    background-color: rgb(255, 0, 140);
+    transform: scale(1.05);
+}
+
+button:active{
+    background-color: rgb(0, 60, 255);
+    transform: scale(1);
+}
